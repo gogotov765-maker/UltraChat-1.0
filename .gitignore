@@ -1,0 +1,17 @@
+# Общие
+.DS_Store
+*.log
+
+# Backend
+backend/node_modules/
+backend/data/
+backend/.env
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/*.iml
+android/.kotlin/
